@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <h2>Lista de Alunos</h2>
+        <!-- 
+        1. Criar um array com 5 notas iniciais (todas começando em 0):
+      let notas = [0, 0, 0, 0, 0];
+
+2. Selecionar TODOS os botões com a classe .btn-nota usando:
+      document.querySelectorAll(".btn-nota")
+
+3. Usar obrigatoriamente o método:
+      .forEach( ... )
+   para percorrer cada botão e adicionar um evento de clique.
+
+4. Cada botão possui um data-id no HTML. 
+   O JavaScript deve pegar esse ID usando:
+      btn.dataset.id
+   e converter para número se necessário.
+
+5. Quando o botão for clicado:
+      • Perguntar a nota do aluno usando prompt()
+      • A nota DEVE ser um número
+      • A nota DEVE estar entre 0 e 10
+      • Se não estiver nesse intervalo → recusar e alertar erro
+      • Se estiver válida → salvar no array notas[id - 1]
+
+6. Atualizar a nota exibida no HTML usando:
+      document.getElementById(`nota-${id}`).textContent = novaNota;
+
+7. Criar uma função chamada atualizarMedia()
+   A função deve:
+      • Somar todas as notas do array usando forEach
+      • Calcular a média
+      • Exibir a média no elemento com id="media"
+      • O valor final deve ter duas casas decimais (.toFixed(2)) -->
+
+        <div class="aluno">
+            Ana — Nota: <span id="nota-1">0</span>
+            <button class="btn-nota" data-id="1">Adicionar Nota</button>
+        </div>
+
+        <div class="aluno">
+            Bruno — Nota: <span id="nota-2">0</span>
+            <button class="btn-nota" data-id="2">Adicionar Nota</button>
+        </div>
+
+        <div class="aluno">
+            Carla — Nota: <span id="nota-3">0</span>
+            <button class="btn-nota" data-id="3">Adicionar Nota</button>
+        </div>
+
+        <div class="aluno">
+            Diego — Nota: <span id="nota-4">0</span>
+            <button class="btn-nota" data-id="4">Adicionar Nota</button>
+        </div>
+
+        <div class="aluno">
+            Eduarda — Nota: <span id="nota-5">0</span>
+            <button class="btn-nota" data-id="5">Adicionar Nota</button>
+        </div>
+
+        <hr>
+
+        <h3>Média da Turma: <span id="media">0.00</span></h3>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
